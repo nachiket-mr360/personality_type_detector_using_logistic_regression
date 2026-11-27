@@ -1,7 +1,7 @@
 # 🧠 PersonaAI — Interactive Personality Type Predictor
 
 An end-to-end Machine Learning web application that predicts personality types with **97% accuracy** using a Logistic Regression classifier, packaged inside an interactive 4-step **Streamlit** wizard with dynamic **Plotly** radar visualizations.
-
+Demo link : https://personality-type-detector-using-logistic.onrender.com/
 ---
 
 ## ✨ Features
@@ -75,7 +75,9 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+---
 
+---
 ---
 
 ## 📸 How It Works
